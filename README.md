@@ -1,17 +1,34 @@
-# animations_cw5_grp4
+# Flutter Animation Assignment
 
-Implicit and explicit animations
+## Group 4 Information
+Sarim Shah - 22K4299  
+Rayyan Zafar - 22K4561  
+Abdul Moiz Farooq - 21K4911  
+Abdul Ali Ahmed - 21K3379  
 
-## Getting Started
+## Description
+This class work shows two types of animations in Flutter which are explicit and implicit.  
+The fade animation uses AnimationController to make the logo appear and disappear in loop.  
+The AnimatedContainer changes size color and shape when button is pressed.  
+This helps to understand basic animation concepts in a simple way.  
 
-This project is a starting point for a Flutter application.
+## Features
+- Fade in and fade out logo (loop)
+- Animated container with size and color change
+- Simple UI with two sections
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+1. Open project in VS Code or Android Studio  
+2. Run `flutter pub get`  
+3. Run `flutter run`  
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Concepts Used
+- AnimationController  
+- FadeTransition  
+- AnimatedContainer  
+- Stateful Widgets
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screen Shots
+<img width="368" height="747" alt="image" src="https://github.com/user-attachments/assets/c7453f66-9163-459a-a8d0-0201bfc7bf0b" />
+<img width="366" height="745" alt="image" src="https://github.com/user-attachments/assets/5994cbb4-4fe3-42a8-bf0e-355b3e87fb01" />
+
